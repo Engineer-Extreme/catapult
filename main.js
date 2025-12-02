@@ -108,7 +108,7 @@ function showHide(e, isDrag, hide, shortcut) {
 
 //Register show shortcut
 ipcMain.handle('setShortcut', (e, boole) => {
-	boole ? globalShortcut.register('Option+Space', () => showHide(null, null, null, true)) : globalShortcut.unregister('Option+Space');
+	boole ? globalShortcut.register('Option+Shift+Space', () => showHide(null, null, null, true)) : globalShortcut.unregister('Option+Shift+Space');
 });
 
 //Hide Dock Icon
