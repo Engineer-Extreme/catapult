@@ -32,16 +32,6 @@
 	"build": {
 		"productName": "Catapult",
 		"appId": "com.catapult.app",
-		"mac": {
-			"category": "public.app-category.utilities",
-			"target": {
-				"target": "default",
-				"arch": [
-					"x64",
-					"arm64"
-				]
-			}
-		},
 		"directories": {
 			"buildResources": "app/assets/build"
 		}
