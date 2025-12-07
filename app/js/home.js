@@ -101,21 +101,21 @@ $(document).on('click', '.project', async (e) => {
 	//If file doesn't exist
 	if (!fs.existsSync(path)) return alert('File or folder was removed.');
 
-	//Open folder or show file if Finder
-	if (openIn == 'Finder') {
+	//Open folder or show file if Explorer
+	if (openIn == 'Explorer') {
 		//Detect if folder
-		let isApp = path.split('.').pop() == 'app';
+		let isApp = path.split('.').pop() == 'exe';
 		let isFolder = isApp ? false : fs.statSync(path).isDirectory();
 
-		//Open In Finder If Folder
-		if (openIn == 'Finder' && isFolder) return shell.openPath(path);
+		//Open In Explorer If Folder
+		if (openIn == 'Explorer' && isFolder) return shell.openPath(path);
 
-		//Show In Finder If Not A Folder
-		if (openIn == 'Finder' && !isFolder) return shell.showItemInFolder(path);
+		//Show In Explorer If Not A Folder
+		if (openIn == 'Explorer' && !isFolder) return shell.showItemInFolder(path);
 	}
 
 	//Open app only
-	if (path.split('.').pop() == 'app' && path.split('/').pop().split('.').slice(0, -1).join('.') == openIn) return openApp(path);
+	if (path.split('.').pop() == 'exe' && path.split('/').pop().split('.').slice(0, -1).join('.') == openIn) return openApp(path);
 
 	//Open Project
 	open(path, { app: { name: openIn } });
@@ -138,7 +138,7 @@ $(document).on('click', '.addProject', async () => {
 		let isFolder = result.filePaths[0].split('.').length < 2;
 		let title = result.filePaths[0].split('/').pop();
 		let path = result.filePaths[0];
-		let openIn = 'Finder';
+		let openIn = 'Explorer';
 
 		//Get Icon
 		let icon = isFolder ? './assets/icons/ico_folder.svg' : await getIcon(path);

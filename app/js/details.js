@@ -17,7 +17,7 @@ async function Details(title, path, icon, openIn, action) {
 			'<p class="project-details-openIn">Open In: <span>' +
 			openIn +
 			'</span> <svg xmlns="http://www.w3.org/2000/svg" width="14" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7" /></svg></p>';
-		html += '<p class="project-details-useFinder">Use Finder</p>';
+		html += '<p class="project-details-useExplorer">Use Explorer</p>';
 		html += '</div>';
 		if (action == 'Edit') html += '<footer><a href="#" class="project-edit" draggable="false">Update Project</a></footer>';
 		if (action == 'New') html += '<footer><a href="#" class="project-save" draggable="false">Save Project</a></footer>';
@@ -40,13 +40,13 @@ $('body').on('click', '.close', () => showHome());
 $('body').on('click', '.project-details-openIn', async () => {
 	remote.dialog
 		.showOpenDialog({
-			defaultPath: '/Applications',
+			defaultPath: 'C:\\Program Files',
 			properties: ['openFile'],
 			message: 'Select Open In Application',
 			filters: [
 				{
 					name: 'Applications',
-					extensions: ['app'],
+					extensions: ['exe'],
 				},
 			],
 		})
@@ -58,8 +58,8 @@ $('body').on('click', '.project-details-openIn', async () => {
 		});
 });
 
-//Use Finder
-$('body').on('click', '.project-details-useFinder', () => $('.project-details-openIn span').text('Finder'));
+//Use Explorer
+$('body').on('click', '.project-details-useExplorer', () => $('.project-details-openIn span').text('Explorer'));
 
 //Edit Project
 $('body').on('click', '.project-edit', async () => {

@@ -1,6 +1,6 @@
 //Settings DB
 const Store = require('electron-store');
-const DB = new Store({ defaults: { openAtLogin: false, lastApplication: 'Finder', projects: [], theme: 'system', shortcut: true } });
+const DB = new Store({ defaults: { openAtLogin: false, lastApplication: 'Explorer', projects: [], theme: 'system', shortcut: true } });
 
 //Modules
 const remote = require('@electron/remote');

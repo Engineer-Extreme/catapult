@@ -84,7 +84,7 @@ If you select to open an app with the same app, Catapult will only launch the ap
 
 
 
- Other: **Use Finder option, design changes and more!**
+ Other: **Use Explorer option, design changes and more!**
 
 
 

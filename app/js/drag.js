@@ -25,7 +25,7 @@ $(document).on('drop', async function (e) {
 	if (!file) return;
 
 	//Is Folder
-	let isApp = file.path.split('.').pop() == 'app';
+	let isApp = file.path.split('.').pop() == 'exe';
 	let isFolder = isApp ? false : fs.statSync(file.path).isDirectory();
 
 	//Hide Blue Border

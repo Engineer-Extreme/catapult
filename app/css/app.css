@@ -449,10 +449,10 @@ input::placeholder {
   font-weight: 500;
 }
 
-.project-details-useFinder {
+.project-details-useExplorer {
   margin-bottom: 15px;
 }
 
-.project-details-useFinder:hover {
+.project-details-useExplorer:hover {
   color: var(--main-font-color-hover);
 }
