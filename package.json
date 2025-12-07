@@ -32,6 +32,9 @@
 	"build": {
 		"productName": "Catapult",
 		"appId": "com.catapult.app",
+		"win": {
+			"target": "squirrel"
+		},
 		"directories": {
 			"buildResources": "app/assets/build"
 		}
