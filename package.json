@@ -7,7 +7,7 @@
 		"start": "nodemon --ext '.' --exec npm run electron",
 		"dev": "NODE_ENV=dev nodemon --ext '.' --exec npm run electron",
 		"electron": "electron .",
-		"build": "electron-builder --mac --arm64"
+		"build": "electron-builder --win --x64"
 	},
 	"author": "Voicu Apostol",
 	"license": "MIT",
