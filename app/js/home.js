@@ -77,7 +77,7 @@ function renderProjects(projects, selectIndex) {
 
 //Create keyboard shortcut
 function keyboardShortcut(i) {
-	if (i < 9) return '⌘' + (i + 1);
+	if (i < 9) return '^' + (i + 1);
 	return '';
 }
 
